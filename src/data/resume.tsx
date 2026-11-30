@@ -182,7 +182,7 @@ export const DATA = {
     },
     {
       company: "Integrated Spine and Pain Care",
-      href: "",
+      href: undefined,
       badges: [],
       location: "Farmingdale, NY",
       title: "Medical Assistant",
@@ -251,8 +251,8 @@ export const DATA = {
     },
     {
       title: "CT Image Reconstruction Pipeline",
-      href: "",
-      dates: "Fall 2025",
+      href: undefined,
+      dates: "2025",
       active: false,
       description:
         "Course project for AMS 325: filtered back-projection in Python that reconstructs CT images from sinograms, using the Radon transform, with reconstructions scored by SSIM and peak SNR.",
