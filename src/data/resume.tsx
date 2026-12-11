@@ -151,7 +151,7 @@ export const DATA = {
       location: "Stony Brook, NY",
       title: "Research Student",
       logoUrl: "https://www.google.com/s2/favicons?domain=stonybrook.edu&sz=128",
-      start: "2026",
+      start: "December 2026",
       end: "",
       description:
         "Member of Dr. Yicun Wang's research team studying real-time phase-contrast MRI in idiopathic normal pressure hydrocephalus (iNPH) versus matched controls. The study measures arterial, venous, and CSF flow, along with brain tissue motion and CSF pulsation in the subarachnoid space, to find better markers for diagnosing iNPH and deciding who should get a shunt.",
