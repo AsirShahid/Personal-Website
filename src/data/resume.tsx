@@ -81,6 +81,8 @@ export const DATA = {
     { name: "SciPy", iconUrl: "https://www.google.com/s2/favicons?domain=scipy.org&sz=128" },
     { name: "Jupyter", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" },
     { name: "Pandas", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" },
+    { name: "PyTorch", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" },
+    { name: "TensorFlow", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
     { name: "Bloomberg", iconUrl: "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128" },
     { name: "Bash", icon: Bash },
     { name: "Linux", icon: Linux },
